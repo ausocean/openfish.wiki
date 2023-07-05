@@ -4,7 +4,7 @@ Clients can download segments of footage or video annotations by querying by loc
 
 OpenFish's API has three types of resources it deals with: capture sources, video streams and annotations. Capture sources are cameras that produces video streams, and each has a name, location, camera hardware information and an optional unique identifier - site ID. Video streams are captured videos and have a start time, end time, stream URL and linked capture source. Annotations are used for labeling interesting things in videos. They store a linked video stream, a bounding box, a start and end time, the observer's name, and the observations themselves. Observations have a flexible format, they use key-value pairs so you can add all sorts of different information. Most commonly used is `species=<species name>`.
 
-# Subpages
+# Pages
 - [General Usage Notes][general-usage-notes]
 - [Capture Sources][capture-sources]
 - [Video Streams][video-streams]

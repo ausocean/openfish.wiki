@@ -1,4 +1,3 @@
-## General Usage Notes
 OpenFish's API uses URLs with a resource type and resource ID for fetching single resources:
 
 **Request**

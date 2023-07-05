@@ -1,4 +1,15 @@
-## Fetching a single capture source
+Capture sources are cameras that produces video streams, and each has a name, location, camera hardware information and an optional unique identifier - site ID. OpenFish provides APIs to create, retrieve, update and delete capture sources, and features to query captures sources by their name and location.
+
+**Page Contents**
+- [Fetching a single capture source](#fetching-a-single-capture-source)
+- [Querying capture sources](#querying-capture-sources)
+- [Creating capture sources](#creating-capture-sources)
+- [Updating a capture source](#updating-a-capture-source)
+- [Deleting a capture source](#deleting-a-capture-source)
+
+---
+
+### Fetching a single capture source
 **Request**
 ```
 GET /api/v1/capturesources/<capture source ID>
@@ -14,7 +25,7 @@ GET /api/v1/capturesources/<capture source ID>
 }
 ```
 
-## Querying capture sources
+### Querying capture sources
 This will filter only those capture sources that have name=`Stony Point Cuttle Cam` and location=`-32.12345,139.12345`
 
 **Request**
@@ -23,7 +34,7 @@ GET /api/v1/capturesources?name=Stony Point Cuttle Cam&location=-32.12345,139.12
 ```
 
 
-## Creating capture sources
+### Creating capture sources
 **Request**
 ```
 POST /api/v1/capturesources HTTP/1.1
@@ -44,7 +55,7 @@ Content-Type: application/json
 }
 ```
 
-## Updating a capture source
+### Updating a capture source
 Only include the data you wish to update. Successful update operation will return 200 OK.
 
 **Request**
@@ -58,7 +69,7 @@ Content-Type: application/json
 ```
 **Response (HTTP 200)**
 
-## Deleting a capture source 
+### Deleting a capture source 
 Successful delete will return 200 OK.
 
 **Request**
