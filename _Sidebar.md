@@ -1,12 +1,12 @@
 ## OpenFish Wiki
-- [API Documentation][api]
+- [API Documentation][api-documentation]
     - [General Usage Notes][general-usage-notes]
     - [Capture Sources][capture-sources]
     - [Video Streams][video-streams]
     - [Annotations][annotations]
 
-[api]: https://github.com/ausocean/openfish/wiki/api
-[general-usage-notes]: https://github.com/ausocean/openfish/wiki/api/general-usage-notes
-[capture-sources]: https://github.com/ausocean/openfish/wiki/api/capture-sources
-[video-streams]: https://github.com/ausocean/openfish/wiki/api/video-streams
-[annotations]: https://github.com/ausocean/openfish/wiki/api/annotations
+[api-documentation]: https://github.com/ausocean/openfish/wiki/api-documentation
+[general-usage-notes]: https://github.com/ausocean/openfish/wiki/general-usage-notes
+[capture-sources]: https://github.com/ausocean/openfish/wiki/capture-sources
+[video-streams]: https://github.com/ausocean/openfish/wiki/video-streams
+[annotations]: https://github.com/ausocean/openfish/wiki/annotations
