@@ -1,4 +1,18 @@
-## Fetching a single video stream
+Video streams are captured videos and have a start time, end time, stream URL and linked capture source. 
+
+
+**Page Contents**
+- [Fetching a single video stream](#fetching-a-single-video-stream)
+- [Querying video streams](#querying-video-streams)
+- [Creating a video stream](#creating-a-video-stream)
+- [Live streams](#live-streams)
+- [Updating a video stream](#updating-a-video-stream)
+- [Deleting a video stream](#deleting-a-video-stream)
+
+---
+
+
+### Fetching a single video stream
 **Request**
 ```
 GET /api/v1/videostreams/<video stream ID>
@@ -14,7 +28,7 @@ GET /api/v1/videostreams/<video stream ID>
 }
 ```
 
-## Querying video streams
+### Querying video streams
 Video streams can be filtered by a start and an end time, and also by the capture source that produced it.
 
 **Request**
@@ -39,7 +53,7 @@ Stream 5: | •---•   :              :
 ```
 
 
-## Creating a video stream
+### Creating a video stream
 **Request**
 ```
 POST http://localhost:3000/api/v1/videostreams
@@ -59,7 +73,7 @@ Content-Type: application/json
 }
 ```
 
-## Live streams
+### Live streams
 Live streams are different to uploading an existing video. This is because we don't know the end time when we start it. The API has the `/api/v1/videostreams/live` endpoint for handling these scenarios.
 
 To start a stream use POST. It takes the current time as the start time.
@@ -89,7 +103,7 @@ PATCH  /api/v1/videostreams/<video stream id>/live
 ```
 **Response (HTTP 200)**
 
-## Updating a video stream
+### Updating a video stream
 Updating a video stream is used if it was to move to a new URL.
 
 **Request**
@@ -104,7 +118,7 @@ Content-Type: application/json
 **Response (HTTP 200)**
 
 
-## Deleting a video stream
+### Deleting a video stream
 Successful delete will return 200 OK.
 
 **Request**
