@@ -1,5 +1,11 @@
 Video streams are captured videos and have a start time, end time, stream URL and linked capture source. 
 
+A stream URL specifies where the video data is stored, so that clients can play back that video. 
+
+Examples:
+- `http://vidgrind.ausocean.org/get?id=1`
+- `https://www.youtube.com/watch?v=abcdefghijk`
+
 
 **Page Contents**
 - [Fetching a single video stream](#fetching-a-single-video-stream)
